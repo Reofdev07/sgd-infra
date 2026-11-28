@@ -7,6 +7,7 @@ del front no la borre.
 - `tauri/MR7 SGD_<versión>_x64-setup.exe` y su `.sig`: el instalador que descarga la actualización.
 - `tauri/MR7 SGD_<versión>_x64_en-US.msi`: el instalador para el área de sistemas.
 
-Publicar una versión: bajar el artifact `escritorio-<versión>` del flujo «Escritorio» de SGD-Front (armado para
-este dominio), copiar sus archivos a `tauri/` y reemplazar `latest.json` **al final**. Así ningún programa ve la
+Publicar una versión: bajar los archivos del Release `escritorio-<dominio>-v<versión>` que deja el flujo «Escritorio»
+de SGD-Front (`gh release download escritorio-<dominio>-v<versión> -R Reofdev07/SGD-Front`), copiarlos a `tauri/` y
+reemplazar `latest.json` **al final**. Así ningún programa ve la
 versión nueva antes de que su instalador esté completo.
