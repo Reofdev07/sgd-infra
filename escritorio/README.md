@@ -9,5 +9,7 @@ del front no la borre.
 
 Publicar una versión: bajar los archivos del Release `escritorio-<dominio>-v<versión>` que deja el flujo «Escritorio»
 de SGD-Front (`gh release download escritorio-<dominio>-v<versión> -R Reofdev07/SGD-Front`), copiarlos a `tauri/` y
-reemplazar `latest.json` **al final**. Así ningún programa ve la
+reemplazar `latest.json` **al final**.
+Ojo: GitHub cambia el espacio del nombre por un punto (`MR7.SGD_…`); hay que devolverles el nombre `MR7 SGD_…`,
+que es el que trae la URL de `latest.json`. Así ningún programa ve la
 versión nueva antes de que su instalador esté completo.
